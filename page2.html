@@ -227,7 +227,7 @@
       if (!el) return;
       const rawText = el.textContent || "";
 
-      // يدعم الرابط العادي أو الرابط بصيغة: رابط|نص الاختصار
+    
       const urlRegex = /((?:https?:\/\/|www\.|\.?\/?[\w-]+\.html)[^\s<|]*)(?:\|([^\n<]+))?/gi;
       let lastIndex = 0;
       const fragment = document.createDocumentFragment();
