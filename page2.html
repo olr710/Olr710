@@ -42,7 +42,7 @@
       display: none;
     }
 
-    /* توهج أبيض خفيف على الخلفية */
+    
     body::before {
       content: "";
       position: fixed;
@@ -94,7 +94,7 @@
       scrollbar-width: none;
       -ms-overflow-style: none;
 
-      /* حواف ظهور وتلاشي ناعمة للنص أعلى وأسفل */
+      
       -webkit-mask-image: linear-gradient(
         to bottom,
         transparent 0%,
@@ -212,7 +212,7 @@
 
 
 
-          page3.html|لوحة النجوم 
+          page3.html| الذهاب الى لوحة النجوم 
 
 
 
@@ -242,7 +242,7 @@
           fragment.appendChild(document.createTextNode(rawText.slice(lastIndex, startIndex)));
         }
 
-        // إزالة علامات الترقيم الملتصقة بنهاية الرابط أو الاختصار إن وجدت
+        
         const targetForPunct = rawAlias ? rawAlias.trim() : rawUrl;
         const cleanTarget = targetForPunct.replace(/[.,!?;:،؛؟]+$/, "");
         const trailingPunct = targetForPunct.slice(cleanTarget.length);
